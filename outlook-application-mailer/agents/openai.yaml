@@ -1,0 +1,10 @@
+interface:
+  display_name: "Outlook 申请邮件中转助手"
+  short_description: "从 Outlook 找原申请邮件生成中转草稿，日常搜索优化自动附导入模板附件，并支持季度批量申请"
+  default_prompt: "使用 $outlook-application-mailer 从我的 Outlook 里找到原始申请邮件，生成待发的中转申请邮件。"
+
+dependencies:
+  tools: []
+
+policy:
+  allow_implicit_invocation: true
